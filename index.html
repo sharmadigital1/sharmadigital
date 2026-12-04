@@ -7,22 +7,23 @@
 
 <title>Sharma Digital | Digital Services & Online Solutions</title>
 
-<!-- FAVICON -->
-<link rel="icon" type="image/jpeg" href="logo.jpg">
+<meta name="description" content="Sharma Digital Nepal provides Facebook Page Creation, Banner Design, YouTube Services, Music Distribution, Online Forms, Digital Marketing and Courier Assistance.">
 
-<meta name="description" content="Sharma Digital Nepal provides Facebook Page Creation, Banner Design, YouTube Services, Music Distribution, Online Forms, Digital Marketing and International Courier Services.">
 <meta name="keywords" content="Sharma Digital Nepal, Digital Services Nepal, Facebook Page Setup, Banner Design, Online Forms, YouTube Services, Music Distribution">
+
 <meta name="author" content="Sharma Digital">
 
-<!-- GOOGLE ADSENSE SCRIPT -->
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+
+<!-- GOOGLE ADSENSE -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778"
-     crossorigin="anonymous"></script>
+crossorigin="anonymous"></script>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
-:root{
+:root {
     --primary:#0057ff;
     --secondary:#00b7ff;
     --dark:#0f172a;
@@ -30,24 +31,25 @@
     --white:#ffffff;
 }
 
-*{
+* {
     margin:0;
     padding:0;
     box-sizing:border-box;
     font-family:'Poppins',sans-serif;
 }
 
-html{
+html {
     scroll-behavior:smooth;
+    scroll-padding-top:85px;
 }
 
-body{
+body {
     background:#f8fafc;
     color:#333;
     overflow-x:hidden;
 }
 
-.container{
+.container {
     width:90%;
     max-width:1200px;
     margin:auto;
@@ -55,77 +57,78 @@ body{
 
 /* HEADER */
 
-header{
-    position:fixed;
+header {
+    position:sticky;
     top:0;
-    left:0;
     width:100%;
     background:#fff;
     box-shadow:0 3px 15px rgba(0,0,0,.08);
     z-index:1000;
 }
 
-.navbar{
+.navbar {
     display:flex;
     justify-content:space-between;
     align-items:center;
     padding:15px 0;
 }
 
-.logo{
-    font-size:28px;
+.logo {
+    font-size:27px;
     font-weight:800;
     color:var(--primary);
 }
 
-.nav-links{
+.nav-links {
     display:flex;
-    gap:25px;
+    gap:20px;
 }
 
-.nav-links a{
+.nav-links a {
     text-decoration:none;
     color:#333;
+    font-size:14px;
     font-weight:600;
     transition:.3s;
 }
 
-.nav-links a:hover{
+.nav-links a:hover {
     color:var(--primary);
 }
 
 /* HERO */
 
-.hero{
-    min-height:100vh;
+.hero {
+    min-height:90vh;
     display:flex;
     align-items:center;
     background:linear-gradient(135deg,#0057ff,#00b7ff);
     color:white;
-    padding-top:90px;
+    padding:70px 0;
 }
 
-.hero-content{
+.hero-content {
     display:grid;
     grid-template-columns:1fr 1fr;
     align-items:center;
-    gap:60px;
+    gap:50px;
 }
 
-.hero-text h1{
-    font-size:60px;
-    line-height:1.1;
+.hero-text h1 {
+    font-size:55px;
+    line-height:1.15;
     margin-bottom:20px;
 }
 
-.hero-text p{
-    font-size:18px;
+.hero-text p {
+    font-size:17px;
     margin-bottom:30px;
+    line-height:1.8;
 }
 
-.btn{
+.btn {
     display:inline-block;
-    padding:15px 35px;
+    padding:14px 32px;
     background:white;
     color:#0057ff;
     text-decoration:none;
@@ -134,45 +137,45 @@ header{
     transition:.3s;
 }
 
-.btn:hover{
+.btn:hover {
     transform:translateY(-4px);
 }
 
-.hero-image img{
+.hero-image img {
     width:100%;
     border-radius:20px;
     box-shadow:0 15px 40px rgba(0,0,0,.2);
 }
 
-/* SECTION */
+/* SECTIONS */
 
-section{
-    padding:90px 0;
+section {
+    padding:80px 0;
 }
 
-.section-title{
+.section-title {
     text-align:center;
-    margin-bottom:60px;
+    margin-bottom:50px;
 }
 
-.section-title h2{
-    font-size:42px;
+.section-title h2 {
+    font-size:40px;
     color:#111;
 }
 
-.section-title p{
+.section-title p {
     color:#666;
     margin-top:10px;
 }
 
-/* GOOGLE ADSENSE */
+/* ADSENSE */
 
-.ad-section{
+.ad-section {
     padding:25px 0;
-    background:#ffffff;
+    background:#fff;
 }
 
-.ad-container{
+.ad-container {
     width:90%;
     max-width:1200px;
     margin:auto;
@@ -180,21 +183,21 @@ section{
     overflow:hidden;
 }
 
-.adsbygoogle{
+.ad-container ins {
     display:block;
-    width:100%;
     min-height:100px;
+    width:100%;
 }
 
 /* SERVICES */
 
-.services-grid{
+.services-grid {
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
     gap:25px;
 }
 
-.service-card{
+.service-card {
     background:white;
     border-radius:20px;
     overflow:hidden;
@@ -202,141 +205,236 @@ section{
     transition:.3s;
 }
 
-.service-card:hover{
+.service-card:hover {
     transform:translateY(-8px);
 }
 
-.service-card img{
+.service-card img {
     width:100%;
     height:200px;
     object-fit:cover;
 }
 
-.service-content{
+.service-content {
     padding:25px;
 }
 
-.service-content h3{
+.service-content h3 {
     margin-bottom:10px;
     color:#0057ff;
 }
 
 /* ABOUT */
 
-.about{
+.about {
     background:white;
 }
 
-.about-content{
+.about-content {
     display:grid;
     grid-template-columns:1fr 1fr;
     gap:50px;
     align-items:center;
 }
 
-.about-content img{
+.about-content img {
     width:100%;
     border-radius:20px;
 }
 
+.about-content p {
+    line-height:1.8;
+}
+
 /* STATS */
 
-.stats{
+.stats {
     background:linear-gradient(135deg,#0057ff,#00b7ff);
     color:white;
 }
 
-.stats-grid{
+.stats-grid {
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
     text-align:center;
     gap:30px;
 }
 
-.stat h3{
-    font-size:45px;
+.stat h3 {
+    font-size:42px;
 }
 
-.stat p{
-    font-size:18px;
+.stat p {
+    font-size:17px;
+}
+
+/* LEGAL PAGES */
+
+.legal-section {
+    background:#f8fafc;
+    padding:70px 0;
+}
+
+.legal-content {
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 25px rgba(0,0,0,.06);
+}
+
+.legal-content h2 {
+    color:#0057ff;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.legal-content h3 {
+    color:#0f172a;
+    margin:25px 0 10px;
+}
+
+.legal-content p,
+.legal-content li {
+    line-height:1.8;
+    color:#555;
+    margin-bottom:10px;
+}
+
+.legal-content ul {
+    padding-left:25px;
+}
+
+.legal-date {
+    color:#777;
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+.legal-content a {
+    color:#0057ff;
 }
 
 /* CONTACT */
 
-.contact{
+.contact {
     background:#0f172a;
     color:white;
 }
 
-.contact-box{
+.contact-box {
     text-align:center;
 }
 
-.contact-box h2{
+.contact-box h2 {
+    font-size:35px;
     margin-bottom:20px;
 }
 
-.contact-box p{
+.contact-box p {
     margin:12px 0;
+    line-height:1.8;
 }
 
-/* MAP */
-
-.map iframe{
-    width:100%;
-    height:400px;
-    border:none;
+.contact-box a:not(.btn) {
+    color:white;
 }
 
 /* FOOTER */
 
-footer{
-    background:black;
+footer {
+    background:#000;
     color:white;
     text-align:center;
-    padding:20px;
+    padding:30px 15px;
+}
+
+footer a {
+    color:white;
+    text-decoration:none;
+    margin:6px 10px;
+    display:inline-block;
+    font-size:14px;
+}
+
+footer a:hover {
+    color:#00b7ff;
 }
 
 /* WHATSAPP */
 
-.whatsapp{
+.whatsapp {
     position:fixed;
     right:20px;
     bottom:20px;
     background:#25D366;
-    width:65px;
-    height:65px;
+    width:60px;
+    height:60px;
     border-radius:50%;
     display:flex;
     justify-content:center;
     align-items:center;
     color:white;
     text-decoration:none;
-    font-size:30px;
+    font-size:28px;
     box-shadow:0 5px 15px rgba(0,0,0,.3);
     z-index:999;
 }
 
 /* MOBILE */
 
-@media(max-width:768px){
+@media(max-width:768px) {
+
+    .navbar {
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .nav-links {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    .nav-links a {
+        font-size:12px;
+    }
+
+    .hero {
+        min-height:auto;
+        padding:65px 0;
+    }
 
     .hero-content,
-    .about-content{
+    .about-content {
         grid-template-columns:1fr;
         text-align:center;
     }
 
-    .hero-text h1{
+    .hero-text h1 {
         font-size:38px;
     }
 
-    .nav-links{
-        display:none;
+    .hero-text p {
+        font-size:15px;
     }
 
-    .section-title h2{
-        font-size:32px;
+    .section-title h2 {
+        font-size:30px;
+    }
+
+    .legal-content {
+        padding:22px;
+    }
+
+    .legal-content h2 {
+        font-size:26px;
+    }
+
+    .stats-grid {
+        grid-template-columns:1fr 1fr;
     }
 
 }
@@ -353,12 +451,14 @@ footer{
 
 <div class="logo">Sharma Digital</div>
 
-<div class="nav-links">
+<nav class="nav-links">
 <a href="#home">Home</a>
 <a href="#services">Services</a>
-<a href="#about">About</a>
+<a href="#about">About Us</a>
+<a href="#privacy">Privacy Policy</a>
+<a href="#terms">Terms</a>
 <a href="#contact">Contact</a>
-</div>
+</nav>
 
 </div>
 </header>
@@ -385,12 +485,12 @@ Digital Marketing and International Courier Assistance.
 
 <div class="hero-image">
 
-<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200" alt="Digital Marketing">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200"
+alt="Digital Marketing">
 
 </div>
 
 </div>
-
 </section>
 
 <!-- GOOGLE ADSENSE AD 1 -->
@@ -399,13 +499,13 @@ Digital Marketing and International Courier Assistance.
 <div class="ad-container">
 
 <ins class="adsbygoogle"
-     data-ad-client="ca-pub-2225749207713778"
-     data-ad-slot="9238621684"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
+data-ad-client="ca-pub-2225749207713778"
+data-ad-slot="9238621684"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
 
 <script>
-    (adsbygoogle = window.adsbygoogle || []).push({});
+(adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 
 </div>
@@ -473,9 +573,7 @@ Digital Marketing and International Courier Assistance.
 </div>
 
 </div>
-
 </div>
-
 </section>
 
 <!-- GOOGLE ADSENSE AD 2 -->
@@ -484,19 +582,19 @@ Digital Marketing and International Courier Assistance.
 <div class="ad-container">
 
 <ins class="adsbygoogle"
-     data-ad-client="ca-pub-2225749207713778"
-     data-ad-slot="9238621684"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
+data-ad-client="ca-pub-2225749207713778"
+data-ad-slot="9238621684"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
 
 <script>
-    (adsbygoogle = window.adsbygoogle || []).push({});
+(adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 
 </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT US -->
 
 <section class="about" id="about">
 
@@ -504,41 +602,65 @@ Digital Marketing and International Courier Assistance.
 
 <div class="section-title">
 <h2>About Sharma Digital</h2>
+<p>Your Trusted Digital Service Partner in Nepal</p>
 </div>
 
 <div class="about-content">
 
-<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200" alt="Business Team">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200"
+alt="Sharma Digital Services">
 
 <div>
 
-<h3>Trusted Digital Service Provider in Nepal</h3>
+<h3>Who We Are</h3>
 
 <br>
 
 <p>
-Sharma Digital is committed to providing quality digital services,
-creative designs, online solutions and marketing support for
-individuals, businesses and organizations throughout Nepal.
+Sharma Digital is a Nepal-based digital service provider focused on
+helping individuals, creators, businesses and organizations grow
+through digital technology and creative solutions.
 </p>
 
 <br>
 
 <p>
-✔ Facebook Page Creation<br>
-✔ Graphic Design & Branding<br>
-✔ YouTube Channel Services<br>
-✔ Music Distribution<br>
-✔ Online Form Services<br>
-✔ Digital Marketing Solutions
+Our goal is to make digital services accessible, affordable
+and convenient for customers throughout Nepal.
+</p>
+
+<br>
+
+<h3>Our Services</h3>
+
+<br>
+
+<p>
+✔ Facebook Page Creation & Setup<br>
+✔ Graphic Design & Banner Design<br>
+✔ YouTube Channel Setup & Optimization<br>
+✔ Music Distribution Assistance<br>
+✔ Online Form Filling Services<br>
+✔ Digital Marketing & Advertising<br>
+✔ Business Promotion & Branding<br>
+✔ International Courier Assistance
+</p>
+
+<br>
+
+<h3>Our Mission</h3>
+
+<br>
+
+<p>
+Our mission is to support digital growth by providing reliable,
+creative and customer-focused services.
 </p>
 
 </div>
 
 </div>
-
 </div>
-
 </section>
 
 <!-- STATS -->
@@ -570,50 +692,304 @@ individuals, businesses and organizations throughout Nepal.
 </div>
 
 </div>
-
 </div>
-
 </section>
 
-<!-- CONTACT -->
+<!-- PRIVACY POLICY -->
 
-<section class="contact" id="contact">
+<section class="legal-section" id="privacy">
 
 <div class="container">
+<div class="legal-content">
 
-<div class="contact-box">
+<h2>Privacy Policy</h2>
 
-<h2>Contact Sharma Digital</h2>
+<p class="legal-date">Last Updated: December 4, 2026</p>
 
-<p>📞 +977 9807538022</p>
+<p>
+Welcome to Sharma Digital. We respect your privacy and are committed
+to protecting your personal information. This Privacy Policy explains
+how we collect, use, store and protect information when you visit
+our website or contact us for our services.
+</p>
 
-<p>📧 sharmadigitalnp@gmail.com</p>
+<h3>1. Information We Collect</h3>
 
-<p>📍 Tilottama-14, Jeetpur, Rupandehi, Nepal</p>
+<p>We may collect the following information when you voluntarily
+contact us or request our services:</p>
+
+<ul>
+<li>Full name</li>
+<li>Phone number and email address</li>
+<li>Business or organization information</li>
+<li>Information required to provide requested services</li>
+<li>Messages, inquiries and feedback</li>
+<li>Basic technical information such as browser type, device information
+and website usage data</li>
+</ul>
+
+<h3>2. How We Use Your Information</h3>
+
+<ul>
+<li>To provide requested digital services.</li>
+<li>To respond to customer inquiries.</li>
+<li>To communicate about service requests and updates.</li>
+<li>To improve our website and customer experience.</li>
+<li>To prevent fraud, misuse and unauthorized activities.</li>
+<li>To comply with applicable laws of Nepal.</li>
+</ul>
+
+<h3>3. Information Sharing</h3>
+
+<p>
+We do not sell or rent customers' personal information.
+We may share necessary information with service providers
+when required to deliver a requested service, operate our
+website or comply with applicable laws.
+</p>
+
+<h3>4. Google AdSense and Advertising Cookies</h3>
+
+<p>
+Our website may display advertisements provided by Google AdSense.
+Google and its advertising partners may use cookies or similar
+technologies to display advertisements, measure advertising
+performance and provide relevant ads.
+</p>
+
+<p>
+Third-party advertising providers may process information
+according to their own privacy policies and applicable laws.
+</p>
+
+<p>
+Learn more:
+<a href="https://policies.google.com/technologies/ads"
+target="_blank" rel="noopener">Google Advertising Policies</a>.
+</p>
+
+<h3>5. Cookies</h3>
+
+<p>
+Cookies are small files stored on your device.
+They may be used to improve website functionality,
+understand website traffic and support advertising.
+You can manage cookies through your browser settings.
+Disabling some cookies may affect certain website features.
+</p>
+
+<h3>6. Data Security</h3>
+
+<p>
+We take reasonable measures to protect personal information
+against unauthorized access, disclosure, alteration or misuse.
+However, no internet transmission or electronic storage system
+can be guaranteed to be completely secure.
+</p>
+
+<h3>7. Data Retention</h3>
+
+<p>
+We retain personal information only for as long as reasonably
+necessary for the purpose for which it was collected,
+or as required by applicable laws.
+</p>
+
+<h3>8. Your Privacy Rights</h3>
+
+<p>
+Subject to applicable Nepalese laws, you may request information
+about your personal data, correction of inaccurate information
+or other appropriate action regarding your personal information.
+</p>
+
+<h3>9. Third-Party Websites</h3>
+
+<p>
+Our website may contain links to Google, YouTube, Facebook,
+Spotify, WhatsApp and other third-party websites.
+We are not responsible for the privacy practices or content
+of external websites.
+</p>
+
+<h3>10. Children's Privacy</h3>
+
+<p>
+Our services are not intended to collect personal information
+from children without appropriate parental or guardian
+involvement where required by law.
+</p>
+
+<h3>11. Changes to This Policy</h3>
+
+<p>
+We may update this Privacy Policy from time to time.
+Any changes will be published on this page with an updated date.
+</p>
+
+<h3>12. Contact Us</h3>
+
+<p>
+<strong>Sharma Digital</strong><br>
+Email: sharmadigitalnp@gmail.com<br>
+Phone: +977 9807538022<br>
+Address: Tilottama-14, Jeetpur, Rupandehi, Nepal
+</p>
 
 </div>
-
 </div>
-
 </section>
 
-<!-- FOOTER -->
+<!-- TERMS AND CONDITIONS -->
 
-<footer>
+<section class="legal-section" id="terms">
 
-© 2026 Sharma Digital. All Rights Reserved.
+<div class="container">
+<div class="legal-content">
 
-<br><br>
+<h2>Terms & Conditions</h2>
 
-Tilottama-14, Jeetpur, Rupandehi, Nepal
+<p class="legal-date">Last Updated: December 4, 2026</p>
 
-</footer>
+<p>
+Welcome to Sharma Digital. By accessing or using our website
+and services, you agree to the following Terms & Conditions.
+Please read them carefully before using our services.
+</p>
 
-<!-- WHATSAPP BUTTON -->
+<h3>1. About Our Services</h3>
 
-<a href="https://wa.me/9779807538022" class="whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-💬
-</a>
+<p>Sharma Digital provides digital and online support services,
+including:</p>
 
-</body>
-</html>
+<ul>
+<li>Facebook Page Creation and Setup</li>
+<li>Graphic Design and Banner Design</li>
+<li>YouTube Channel Setup and Support</li>
+<li>Music Distribution Assistance</li>
+<li>Online Form Filling Assistance</li>
+<li>Digital Marketing and Advertising</li>
+<li>Business Promotion and Branding</li>
+<li>International Courier Assistance</li>
+</ul>
+
+<h3>2. Service Requests</h3>
+
+<p>
+Customers must provide accurate information and necessary
+materials when requesting our services.
+Work will begin after the service requirements, pricing
+and delivery timeline have been agreed upon.
+</p>
+
+<h3>3. Pricing and Payment</h3>
+
+<p>
+Service prices will be communicated to customers before
+confirmation of an order.
+Any applicable additional charges will be communicated
+in advance.
+Payment methods and payment deadlines will be agreed upon
+before the service begins.
+</p>
+
+<h3>4. Cancellation and Refund Policy</h3>
+
+<p>
+Customers may request cancellation by contacting us
+as soon as possible.
+</p>
+
+<ul>
+<li>Cancellation requests will be reviewed according
+to the progress of the requested service.</li>
+<li>Refund eligibility will depend on the nature of the
+service, work already completed and applicable laws.</li>
+<li>If a paid service is not provided as agreed,
+customers may request an appropriate remedy or refund.</li>
+<li>Where a service does not match its agreed description,
+applicable consumer protection and e-commerce laws apply.</li>
+</ul>
+
+<p>
+Nothing in this policy is intended to limit any consumer
+rights provided by Nepalese law.
+</p>
+
+<h3>5. Delivery Time</h3>
+
+<p>
+Estimated completion times will be communicated before
+confirming a service request.
+Delivery times may vary depending on the complexity of
+the work, customer-provided materials and third-party
+platform processing.
+</p>
+
+<h3>6. Customer Responsibilities</h3>
+
+<ul>
+<li>Provide correct and lawful information.</li>
+<li>Own or have permission to use submitted images, videos,
+music, logos and other materials.</li>
+<li>Not request unlawful, misleading or fraudulent services.</li>
+<li>Respect intellectual property rights.</li>
+<li>Provide required approvals and feedback on time.</li>
+</ul>
+
+<h3>7. Intellectual Property</h3>
+
+<p>
+All original designs and materials created by Sharma Digital
+remain subject to the agreed ownership and usage rights.
+Customers are responsible for obtaining permission to use
+materials they provide.
+Third-party trademarks, logos and copyrighted materials
+remain the property of their respective owners.
+</p>
+
+<h3>8. Third-Party Platforms</h3>
+
+<p>
+Our services may involve third-party platforms including
+Facebook, Google, YouTube, Spotify, Apple Music and
+courier companies.
+These platforms operate independently and have their own
+policies, terms and conditions.
+We cannot guarantee approval, account growth, monetization,
+distribution acceptance or uninterrupted availability
+of third-party services.
+</p>
+
+<h3>9. Music Distribution</h3>
+
+<p>
+Customers submitting music must have the necessary rights
+and permissions for submitted recordings, compositions,
+artwork and related materials.
+Distribution depends on the acceptance policies of
+the respective music platforms.
+</p>
+
+<h3>10. Online Forms and Applications</h3>
+
+<p>
+We provide assistance with online forms and applications
+based on information supplied by customers.
+Final approval of any government application, registration
+or official document remains the responsibility of the
+relevant government authority.
+</p>
+
+<h3>11. Courier Assistance</h3>
+
+<p>
+Courier services may depend on independent transportation
+and delivery partners.
+Delivery timelines, service areas, charges and restrictions
+will be communicated where applicable.
+Shipments remain subject to relevant customs,
+transportation and other applicable laws.
+</p>
+
+<h3>12
