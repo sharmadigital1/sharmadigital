@@ -1,339 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Sharma Digital | Digital Marketing & Online Services</title>
+  <title>Sharma Digital | Digital Marketing & Online Services in Nepal</title>
   <meta name="description" content="Sharma Digital provides digital marketing, social media promotion, graphic design, music distribution and online services in Nepal.">
+  <link rel="canonical" href="https://sharmaganesh12.com.np/index.html">
+  <meta name="theme-color" content="#082b59">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sharma Digital">
+  <meta property="og:title" content="Sharma Digital | Digital Marketing & Online Services in Nepal">
+  <meta property="og:description" content="Sharma Digital provides digital marketing, social media promotion, graphic design, music distribution and online services in Nepal.">
+  <meta property="og:url" content="https://sharmaganesh12.com.np/index.html">
+  <meta property="og:image" content="https://sharmaganesh12.com.np/logo.jpg">
+  <meta name="google-adsense-account" content="ca-pub-2225749207713778">
 
   <link rel="icon" type="image/jpeg" href="logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 
-  <!-- Google AdSense: keep this script only once -->
+  <!-- Google AdSense: keep this script only once per page -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778"
     crossorigin="anonymous"></script>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: #f7f9fc;
-      color: #172033;
-      line-height: 1.7;
-    }
-
-    [hidden] { display: none !important; }
-
-    a { text-decoration: none; color: inherit; }
-
-    .container {
-      width: 90%;
-      max-width: 1150px;
-      margin: auto;
-    }
-
-    header {
-      background: #fff;
-      box-shadow: 0 2px 15px rgba(0,0,0,.07);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .navbar {
-      min-height: 75px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      padding: 12px 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 23px;
-      font-weight: 800;
-      color: #123b72;
-    }
-
-    .brand img {
-      width: 48px;
-      height: 48px;
-      object-fit: contain;
-      border-radius: 8px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: #26364d;
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    nav a:hover { color: #0879e8; }
-
-    .hero {
-      background: linear-gradient(120deg, #082b59, #0879e8);
-      color: white;
-      text-align: center;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(30px, 5vw, 52px);
-      line-height: 1.2;
-      margin-bottom: 20px;
-    }
-
-    .hero p {
-      max-width: 720px;
-      margin: 0 auto 28px;
-      color: #e5efff;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #fff;
-      color: #075bb4;
-      padding: 12px 25px;
-      border-radius: 7px;
-      font-weight: 600;
-      margin: 5px;
-    }
-
-    .btn-primary {
-      background: #0879e8;
-      color: white;
-    }
-
-    .section {
-      padding: 65px 0;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 35px;
-    }
-
-    .section-title h2 {
-      font-size: 30px;
-      color: #123b72;
-      margin-bottom: 8px;
-    }
-
-    .section-title p { color: #68778c; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 22px;
-    }
-
-    .service-card {
-      background: white;
-      padding: 27px;
-      border-radius: 12px;
-      box-shadow: 0 5px 20px rgba(0,0,0,.05);
-      border: 1px solid #edf0f5;
-      transition: .25s;
-    }
-
-    .service-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(0,0,0,.09);
-    }
-
-    .service-card .emoji {
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .service-card h3 {
-      color: #123b72;
-      margin-bottom: 9px;
-      font-size: 18px;
-    }
-
-    .service-card p {
-      color: #68778c;
-      font-size: 14px;
-    }
-
-    .about-preview {
-      background: #edf4fc;
-      text-align: center;
-    }
-
-    .about-preview p {
-      max-width: 780px;
-      margin: auto;
-      color: #53647b;
-    }
-
-    .contact-preview {
-      text-align: center;
-      background: white;
-    }
-
-    .contact-preview p { margin: 8px 0; }
-
-    .ad-container {
-      width: 100%;
-      max-width: 1000px;
-      min-height: 90px;
-      margin: 25px auto;
-      padding: 10px;
-      text-align: center;
-      overflow: hidden;
-    }
-
-    footer {
-      background: #071d3b;
-      color: #dce7f7;
-      padding: 45px 0 18px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 30px;
-      margin-bottom: 30px;
-    }
-
-    footer h3 {
-      color: white;
-      margin-bottom: 13px;
-      font-size: 18px;
-    }
-
-    footer p, footer a {
-      color: #c3d0e2;
-      font-size: 14px;
-    }
-
-    footer a {
-      display: block;
-      margin: 7px 0;
-      cursor: pointer;
-    }
-
-    footer a:hover { color: #fff; }
-
-    .copyright {
-      border-top: 1px solid #29405e;
-      padding-top: 17px;
-      text-align: center;
-      font-size: 13px;
-      color: #aebed3;
-    }
-
-    .page-view {
-      min-height: 65vh;
-      padding: 65px 0;
-    }
-
-    .page-content {
-      background: white;
-      padding: 35px;
-      border-radius: 12px;
-      box-shadow: 0 5px 20px rgba(0,0,0,.05);
-    }
-
-    .page-content h1 {
-      color: #123b72;
-      margin-bottom: 20px;
-      font-size: 32px;
-    }
-
-    .page-content h2 {
-      color: #123b72;
-      font-size: 19px;
-      margin: 24px 0 8px;
-    }
-
-    .page-content p, .page-content li {
-      color: #53647b;
-      margin-bottom: 12px;
-      font-size: 14px;
-    }
-
-    .page-content ul {
-      padding-left: 22px;
-    }
-
-    .back-home {
-      display: inline-block;
-      margin-top: 25px;
-      background: #0879e8;
-      color: white;
-      padding: 10px 20px;
-      border-radius: 6px;
-      font-size: 14px;
-    }
-
-    .whatsapp {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      background: #20bd5a;
-      color: white;
-      padding: 12px 18px;
-      border-radius: 30px;
-      font-weight: 600;
-      z-index: 99;
-      box-shadow: 0 4px 12px rgba(0,0,0,.2);
-    }
-
-    @media(max-width: 650px) {
-      .navbar { justify-content: center; }
-      nav { justify-content: center; gap: 13px; }
-      .hero { padding: 75px 15px; }
-      .page-content { padding: 22px; }
-      .section { padding: 48px 0; }
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Sharma Digital",
+    "url": "https://sharmaganesh12.com.np/",
+    "logo": "https://sharmaganesh12.com.np/logo.jpg",
+    "email": "sharmadigitalnp@gmail.com",
+    "telephone": "+977 9807538022",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Tilottama-14, Jeetpur",
+      "addressRegion": "Rupandehi",
+      "addressCountry": "NP"
+    },
+    "sameAs": ["https://www.youtube.com/@sharmadigitalnp"]
+  }
+  </script>
 </head>
-
 <body>
-
+<a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container navbar">
-    <a href="#home" class="brand" onclick="goHome(event)">
-      <img src="logo.jpg" alt="Sharma Digital Logo">
+    <a href="index.html" class="brand">
+      <img src="logo.jpg" alt="Sharma Digital logo" width="48" height="48">
       <span>Sharma Digital</span>
     </a>
-
-    <nav>
-      <a href="#home" onclick="goHome(event)">Home</a>
-      <a href="#services" onclick="goHome(event, 'services')">Services</a>
-      <a href="#about" onclick="openPage(event, 'about')">About</a>
-      <a href="#contact" onclick="openPage(event, 'contact')">Contact</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </div>
 </header>
 
-<!-- HOME PAGE -->
-<main id="home-view" class="view">
+<main id="main">
 
   <section class="hero">
     <div class="container">
@@ -342,13 +70,15 @@
         Your trusted digital partner in Nepal. We help businesses, creators
         and artists grow through digital marketing, creative design and online services.
       </p>
-      <a href="#services" class="btn" onclick="goHome(event, 'services')">Explore Services</a>
-      <a href="#contact" class="btn btn-primary" onclick="openPage(event, 'contact')">Contact Us</a>
+      <a href="#services" class="btn">Explore Services</a>
+      <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      <a href="videos.html" class="btn btn-outline">Watch Videos</a>
     </div>
   </section>
 
   <!-- AdSense Ad Unit -->
-  <div class="container ad-container">
+  <div class="container ad-container" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
     <ins class="adsbygoogle"
       style="display:block"
       data-ad-client="ca-pub-2225749207713778"
@@ -373,31 +103,26 @@
           <h3>Facebook Page Setup</h3>
           <p>Professional Facebook page creation, setup and optimization for your business.</p>
         </div>
-
         <div class="service-card">
           <div class="emoji">🎨</div>
           <h3>Banner & Graphic Design</h3>
           <p>Creative social media posts, promotional banners, logos and digital graphics.</p>
         </div>
-
         <div class="service-card">
           <div class="emoji">▶️</div>
           <h3>YouTube Services</h3>
           <p>YouTube channel setup, branding, video promotion and channel growth support.</p>
         </div>
-
         <div class="service-card">
           <div class="emoji">🎵</div>
           <h3>Music Distribution</h3>
           <p>Music release support for digital streaming platforms and artist promotion.</p>
         </div>
-
         <div class="service-card">
           <div class="emoji">📝</div>
           <h3>Online Forms</h3>
           <p>Online form filling and digital application assistance.</p>
         </div>
-
         <div class="service-card">
           <div class="emoji">📈</div>
           <h3>Digital Marketing</h3>
@@ -407,8 +132,31 @@
     </div>
   </section>
 
+  <section class="section section-alt" id="videos">
+    <div class="container">
+      <div class="section-title">
+        <h2>Learn From Our YouTube Channel</h2>
+        <p>Tips and walkthroughs on graphic design, digital marketing, music distribution and more.</p>
+      </div>
+      <div class="video-feature">
+      <div class="yt-frame">
+        <button type="button" class="yt-facade" data-yt-playlist="UUKayusSEoQoP_4qu09GyxKw" aria-label="Play the latest Sharma Digital videos">
+          <span class="yt-play" aria-hidden="true"></span>
+          <span class="yt-caption">Watch the latest Sharma Digital videos</span>
+          <span class="yt-sub">Plays right here &middot; no need to leave the site</span>
+        </button>
+      </div>
+      </div>
+      <div class="center">
+        <a href="videos.html" class="btn btn-primary">Browse Videos by Topic</a>
+        <a href="https://www.youtube.com/@sharmadigitalnp?sub_confirmation=1" class="btn btn-youtube" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      </div>
+    </div>
+  </section>
+
   <!-- AdSense Ad Unit -->
-  <div class="container ad-container">
+  <div class="container ad-container" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
     <ins class="adsbygoogle"
       style="display:block"
       data-ad-client="ca-pub-2225749207713778"
@@ -431,7 +179,22 @@
         We provide digital marketing, graphic design, music distribution
         assistance and other online services.
       </p>
-      <a href="#about" class="back-home" onclick="openPage(event, 'about')">Read More About Us</a>
+      <a href="about.html" class="back-home">Read More About Us</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq">
+      <details><summary>Which services does Sharma Digital offer?</summary><p>We offer Facebook page setup, banner and graphic design, YouTube channel services, music distribution support, online form filling, and digital marketing including Google Ads and Facebook Ads.</p></details>
+      <details><summary>How do I request a service?</summary><p>Email sharmadigitalnp@gmail.com or message us on WhatsApp at +977 9807538022 with a short description of what you need.</p></details>
+      <details><summary>How are prices and delivery times decided?</summary><p>Prices, payment methods and delivery timelines are shared with you before a service is confirmed, so you know the details up front.</p></details>
+      <details><summary>Where is Sharma Digital located?</summary><p>Our office is at Tilottama-14, Jeetpur, Rupandehi, Nepal.</p></details>
+      <details><summary>Where can I watch your videos?</summary><p>On our YouTube channel, @sharmadigitalnp. You can also play videos directly on the Videos page of this website.</p></details>
+      </div>
     </div>
   </section>
 
@@ -444,282 +207,48 @@
       <p><strong>Email:</strong> sharmadigitalnp@gmail.com</p>
       <p><strong>Phone / WhatsApp:</strong> +977 9807538022</p>
       <p><strong>Location:</strong> Tilottama-14, Jeetpur, Rupandehi, Nepal</p>
-      <a href="#contact" class="back-home" onclick="openPage(event, 'contact')">Contact Us</a>
+      <a href="contact.html" class="back-home">Contact Us</a>
     </div>
   </section>
 
 </main>
 
-<!-- ABOUT US PAGE -->
-<main id="about-view" class="view page-view" hidden>
-  <div class="container">
-    <div class="page-content">
-      <h1>About Us</h1>
-      <p>
-        Welcome to Sharma Digital. We are a Nepal-based digital service provider
-        helping businesses, individuals, creators and artists improve their
-        online presence.
-      </p>
-
-      <h2>Who We Are</h2>
-      <p>
-        Sharma Digital focuses on digital marketing, social media promotion,
-        graphic design, music distribution assistance, online form services
-        and digital branding.
-      </p>
-
-      <h2>Our Mission</h2>
-      <p>
-        Our mission is to make digital services more accessible and help
-        individuals, businesses and creators grow in the digital world.
-      </p>
-
-      <h2>Our Services</h2>
-      <ul>
-        <li>Digital marketing and online promotion</li>
-        <li>Facebook and social media page setup</li>
-        <li>Graphic design and promotional banners</li>
-        <li>YouTube channel and video promotion support</li>
-        <li>Music distribution assistance</li>
-        <li>Online form filling and digital assistance</li>
-      </ul>
-
-      <h2>Our Location</h2>
-      <p>Tilottama-14, Jeetpur, Rupandehi, Nepal.</p>
-
-      <a href="#home" class="back-home" onclick="goHome(event)">Back to Home</a>
-    </div>
-  </div>
-</main>
-
-<!-- PRIVACY POLICY PAGE -->
-<main id="privacy-view" class="view page-view" hidden>
-  <div class="container">
-    <div class="page-content">
-      <h1>Privacy Policy</h1>
-      <p><strong>Last Updated:</strong> December 4, 2026</p>
-
-      <p>
-        Sharma Digital respects your privacy. This Privacy Policy explains
-        how information may be collected, used and protected when you visit
-        our website or contact us for services.
-      </p>
-
-      <h2>1. Information We Collect</h2>
-      <p>
-        We may collect information you voluntarily provide, such as your name,
-        phone number, email address and details about the service you request.
-      </p>
-
-      <h2>2. How We Use Information</h2>
-      <ul>
-        <li>To respond to enquiries and service requests.</li>
-        <li>To provide and improve our services.</li>
-        <li>To communicate important service-related information.</li>
-        <li>To help maintain website security and performance.</li>
-      </ul>
-
-      <h2>3. Cookies</h2>
-      <p>
-        Our website or third-party services may use cookies and similar
-        technologies to improve website functionality and understand website usage.
-      </p>
-
-      <h2>4. Google AdSense and Advertising</h2>
-      <p>
-        This website may display advertisements through Google AdSense.
-        Google and its partners may use cookies or similar technologies
-        to display and measure advertisements, subject to their policies
-        and your applicable settings.
-      </p>
-      <p>
-        For more information, please review
-        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">
-          Google's advertising policies
-        </a>.
-      </p>
-
-      <h2>5. Third-Party Services</h2>
-      <p>
-        Our website may link to third-party websites or services, including
-        social media and messaging platforms. Their privacy practices are
-        governed by their own policies.
-      </p>
-
-      <h2>6. Information Security</h2>
-      <p>
-        We take reasonable steps to protect information shared with us.
-        However, no online transmission or storage system can be guaranteed
-        to be completely secure.
-      </p>
-
-      <h2>7. Your Rights</h2>
-      <p>
-        You may contact us to ask about personal information you have shared
-        with us or request correction where applicable under relevant law.
-      </p>
-
-      <h2>8. Nepal's Applicable Laws</h2>
-      <p>
-        We aim to handle personal information in accordance with applicable
-        laws of Nepal, including the Privacy Act, 2075, where applicable.
-      </p>
-
-      <h2>9. Contact</h2>
-      <p>
-        For privacy-related questions, contact:
-        sharmadigitalnp@gmail.com
-      </p>
-
-      <a href="#home" class="back-home" onclick="goHome(event)">Back to Home</a>
-    </div>
-  </div>
-</main>
-
-<!-- TERMS AND CONDITIONS PAGE -->
-<main id="terms-view" class="view page-view" hidden>
-  <div class="container">
-    <div class="page-content">
-      <h1>Terms & Conditions</h1>
-      <p><strong>Last Updated:</strong> December 4, 2026</p>
-
-      <p>
-        Welcome to Sharma Digital. By accessing this website or requesting
-        our services, you agree to these Terms & Conditions.
-        Please read them carefully.
-      </p>
-
-      <h2>1. Services</h2>
-      <p>
-        Sharma Digital offers digital marketing, graphic design, social media
-        promotion, music distribution assistance, online form assistance
-        and related digital services.
-      </p>
-
-      <h2>2. Service Requests</h2>
-      <p>
-        Customers should provide accurate information when requesting a service.
-        We may ask for additional details before beginning work.
-      </p>
-
-      <h2>3. Pricing and Payments</h2>
-      <p>
-        Service prices, payment methods and delivery timelines will be
-        communicated before a service is confirmed. Any applicable taxes
-        or charges will be handled as required by law.
-      </p>
-
-      <h2>4. Delivery and Completion</h2>
-      <p>
-        Completion times may vary depending on the type of service,
-        customer requirements and third-party platform processes.
-        We will communicate reasonable updates where possible.
-      </p>
-
-      <h2>5. Cancellation and Refunds</h2>
-      <p>
-        Cancellation and refund requests will be considered based on the
-        service status, work already completed and applicable consumer
-        protection laws of Nepal. Any agreed refund terms will be
-        communicated clearly.
-      </p>
-
-      <h2>6. Customer Responsibilities</h2>
-      <p>
-        Customers must provide lawful content, accurate information and
-        necessary permissions for materials submitted to us.
-        Customers must not request services that violate applicable laws
-        or third-party rights.
-      </p>
-
-      <h2>7. Intellectual Property</h2>
-      <p>
-        Ownership and permitted use of designs, promotional materials,
-        music and other deliverables will depend on the service agreement
-        and any applicable third-party platform terms.
-      </p>
-
-      <h2>8. Third-Party Platforms</h2>
-      <p>
-        Some services may involve third-party platforms such as Google,
-        Facebook, YouTube and music streaming services. We do not control
-        their policies, decisions, availability or changes.
-      </p>
-
-      <h2>9. Changes to These Terms</h2>
-      <p>
-        We may update these Terms & Conditions when necessary.
-        Updated terms will be published on this page.
-      </p>
-
-      <h2>10. Applicable Laws</h2>
-      <p>
-        These terms are intended to operate subject to applicable laws
-        of Nepal, including relevant consumer protection and electronic
-        commerce requirements where applicable.
-      </p>
-
-      <h2>11. Contact</h2>
-      <p>
-        For questions about these terms, contact:
-        sharmadigitalnp@gmail.com
-      </p>
-
-      <a href="#home" class="back-home" onclick="goHome(event)">Back to Home</a>
-    </div>
-  </div>
-</main>
-
-<!-- CONTACT US PAGE -->
-<main id="contact-view" class="view page-view" hidden>
-  <div class="container">
-    <div class="page-content">
-      <h1>Contact Us</h1>
-      <p>
-        Have a question, need a digital service or want to discuss a project?
-        Contact Sharma Digital using the details below.
-      </p>
-
-      <h2>Business Name</h2>
-      <p>Sharma Digital</p>
-
-      <h2>Email Address</h2>
-      <p><a href="mailto:sharmadigitalnp@gmail.com">sharmadigitalnp@gmail.com</a></p>
-
-      <h2>Phone / WhatsApp</h2>
-      <p><a href="https://wa.me/9779807538022" target="_blank" rel="noopener">+977 9807538022</a></p>
-
-      <h2>Office Address</h2>
-      <p>Tilottama-14, Jeetpur, Rupandehi, Nepal.</p>
-
-      <h2>Business Enquiries</h2>
-      <p>
-        For digital marketing, graphic design, music distribution,
-        online promotion and other service enquiries, please email us
-        or contact us through WhatsApp.
-      </p>
-
-      <a href="https://wa.me/9779807538022" class="back-home" target="_blank" rel="noopener">Message on WhatsApp</a>
-      <a href="#home" class="back-home" onclick="goHome(event)">Back to Home</a>
-    </div>
-  </div>
-</main>
-
-<!-- ONE COMMON FOOTER FOR ALL PAGES -->
 <footer>
   <div class="container">
     <div class="footer-grid">
-
       <div>
         <h3>Sharma Digital</h3>
-        <p>
-          Your digital growth partner in Nepal.
-          Helping businesses, creators and artists grow online.
-        </p>
+        <p>Your digital growth partner in Nepal. Helping businesses, creators and artists grow online.</p>
       </div>
-
       <div>
         <h3>Quick Links</h3>
-        <a href="#home" onclick="goHome(event)">Home</a>
-        <a href="#services" onclick="goHome(event, 'services')">Our Services</a>
-        <a href="#about" onclick="openPa
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Our Services</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>sharmadigitalnp@gmail.com</p>
+        <p>+977 9807538022</p>
+        <a href="https://www.youtube.com/@sharmadigitalnp" target="_blank" rel="noopener">YouTube: @sharmadigitalnp</a>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; <span id="year">2026</span> Sharma Digital. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/9779807538022" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script src="videos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
