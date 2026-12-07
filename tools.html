@@ -43,70 +43,109 @@
   <section class="section">
     <div class="container">
 
-      <div class="tool-tabs" role="tablist" aria-label="Choose a tool">
-        <button type="button" role="tab" id="tab-image" aria-selected="true" aria-controls="panel-image">Image Converter</button>
-        <button type="button" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio">Audio Converter</button>
+      <div class="tool-picker" role="tablist" aria-label="Choose a tool">
+        <button type="button" class="tool-pick" role="tab" id="tab-image" aria-selected="true" aria-controls="panel-image">
+          <span class="ic" aria-hidden="true">🖼️</span><span><strong>Image Converter</strong><small>JPG &middot; PNG &middot; WebP, resize &amp; compress</small></span>
+        </button>
+        <button type="button" class="tool-pick" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio">
+          <span class="ic" aria-hidden="true">🎧</span><span><strong>Audio Converter</strong><small>MP3 &middot; WAV, or sound from a video</small></span>
+        </button>
       </div>
 
-      <!-- IMAGE CONVERTER -->
+      <!-- IMAGE -->
       <div class="tool-box" id="panel-image" role="tabpanel" aria-labelledby="tab-image">
-        <div class="tool-step">
-          <span class="tool-num">1</span>
-          <label class="tool-open">
-            Open images
-            <input type="file" id="img-file" accept="image/*" multiple hidden>
-          </label>
-          <span class="tool-hint" id="img-hint">or drop files here &middot; JPG, PNG, WebP, GIF, BMP</span>
-        </div>
-        <div class="tool-step">
-          <span class="tool-num">2</span>
-          <div class="seg" id="img-format" role="group" aria-label="Output format">
-            <button type="button" data-v="image/jpeg" aria-pressed="true">jpg</button>
-            <button type="button" data-v="image/png" aria-pressed="false">png</button>
-            <button type="button" data-v="image/webp" aria-pressed="false">webp</button>
+        <div class="tool-sec">
+          <h3><span class="tool-num">1</span>Choose images</h3>
+          <div class="drop">
+            <label class="tool-open">📂 Open images<input type="file" id="img-file" accept="image/*" multiple hidden></label>
+            <p>or drag &amp; drop here &middot; JPG, PNG, WebP, GIF, BMP</p>
+            <ul class="filelist" id="img-files"></ul>
           </div>
         </div>
-        <div class="tool-opts">
-          <label>Quality <output id="img-q-out">85%</output>
-            <input type="range" id="img-q" min="30" max="100" value="85">
-          </label>
-          <label>Max width (px, optional)
-            <input type="number" id="img-w" min="16" max="8000" placeholder="original">
-          </label>
+        <div class="tool-sec">
+          <h3><span class="tool-num">2</span>Settings</h3>
+          <div class="rowlabel">Convert to</div>
+          <div class="pills" id="img-format" role="group" aria-label="Output format">
+            <button type="button" data-v="image/jpeg" aria-pressed="true">JPG</button>
+            <button type="button" data-v="image/png" aria-pressed="false">PNG</button>
+            <button type="button" data-v="image/webp" aria-pressed="false">WebP</button>
+          </div>
+          <div class="rowlabel">Quality</div>
+          <div class="pills" id="img-quality" role="group" aria-label="Quality">
+            <button type="button" data-v="0.5" aria-pressed="false">Small<small>50%</small></button>
+            <button type="button" data-v="0.75" aria-pressed="false">Standard<small>75%</small></button>
+            <button type="button" data-v="0.9" aria-pressed="true">Good<small>90%</small></button>
+            <button type="button" data-v="1" aria-pressed="false">Best<small>100%</small></button>
+          </div>
+          <div class="rowlabel">Size (width)</div>
+          <div class="pills" id="img-size" role="group" aria-label="Size">
+            <button type="button" data-v="0" aria-pressed="true">Original</button>
+            <button type="button" data-v="1920" aria-pressed="false">1920 px</button>
+            <button type="button" data-v="1280" aria-pressed="false">1280 px</button>
+            <button type="button" data-v="1080" aria-pressed="false">1080 px</button>
+            <button type="button" data-v="720" aria-pressed="false">720 px</button>
+            <button type="button" data-v="500" aria-pressed="false">500 px</button>
+          </div>
         </div>
-        <button type="button" class="btn btn-primary tool-go" id="img-go" disabled>Convert</button>
-        <ul class="tool-results" id="img-results" aria-live="polite"></ul>
+        <div class="tool-sec">
+          <h3><span class="tool-num">3</span>Convert</h3>
+          <div class="tool-actions">
+            <button type="button" class="btn btn-primary" id="img-go" disabled>✨ Convert now</button>
+            <button type="button" class="btn btn-light" id="img-dl" disabled>⬇ Download all</button>
+            <button type="button" class="btn btn-light" id="img-clear" disabled>🗑 Clear</button>
+          </div>
+          <div class="bar" id="img-bar"><i></i></div>
+          <ul class="tool-results" id="img-results" aria-live="polite"></ul>
+        </div>
       </div>
 
-      <!-- AUDIO CONVERTER -->
+      <!-- AUDIO -->
       <div class="tool-box" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" hidden>
-        <div class="tool-step">
-          <span class="tool-num">1</span>
-          <label class="tool-open">
-            Open files
-            <input type="file" id="aud-file" accept="audio/*,video/*" multiple hidden>
-          </label>
-          <span class="tool-hint" id="aud-hint">or drop files here &middot; audio, or a video to extract its sound</span>
-        </div>
-        <div class="tool-step">
-          <span class="tool-num">2</span>
-          <div class="seg" id="aud-format" role="group" aria-label="Output format">
-            <button type="button" data-v="mp3" aria-pressed="true">mp3</button>
-            <button type="button" data-v="wav" aria-pressed="false">wav</button>
+        <div class="tool-sec">
+          <h3><span class="tool-num">1</span>Choose files</h3>
+          <div class="drop">
+            <label class="tool-open">📂 Open files<input type="file" id="aud-file" accept="audio/*,video/*" multiple hidden></label>
+            <p>or drag &amp; drop here &middot; audio files, or a video to take its sound</p>
+            <ul class="filelist" id="aud-files"></ul>
           </div>
         </div>
-        <div class="tool-opts">
-          <label>Quality (MP3)
-            <select id="aud-q">
-              <option value="64">Economy &ndash; 64 kbps</option>
-              <option value="128" selected>Standard &ndash; 128 kbps</option>
-              <option value="192">Good &ndash; 192 kbps</option>
-              <option value="320">Best &ndash; 320 kbps</option>
-            </select>
-          </label>
+        <div class="tool-sec">
+          <h3><span class="tool-num">2</span>Settings</h3>
+          <div class="rowlabel">Convert to</div>
+          <div class="pills" id="aud-format" role="group" aria-label="Output format">
+            <button type="button" data-v="mp3" aria-pressed="true">MP3</button>
+            <button type="button" data-v="wav" aria-pressed="false">WAV</button>
+          </div>
+          <div class="rowlabel">Quality (MP3)</div>
+          <div class="pills" id="aud-quality" role="group" aria-label="Quality">
+            <button type="button" data-v="64" aria-pressed="false">Economy<small>64 kbps</small></button>
+            <button type="button" data-v="128" aria-pressed="true">Standard<small>128 kbps</small></button>
+            <button type="button" data-v="192" aria-pressed="false">Good<small>192 kbps</small></button>
+            <button type="button" data-v="320" aria-pressed="false">Best<small>320 kbps</small></button>
+          </div>
+          <div class="rowlabel">Channels</div>
+          <div class="pills" id="aud-ch" role="group" aria-label="Channels">
+            <button type="button" data-v="2" aria-pressed="true">Stereo</button>
+            <button type="button" data-v="1" aria-pressed="false">Mono <small>smaller file</small></button>
+          </div>
         </div>
-        <button type="button" class="btn btn-primary tool-go" id="aud-go" disabled>Convert</button>
-        <ul class="tool-results" id="aud-results" aria-live="polite"></ul>
+        <div class="tool-sec">
+          <h3><span class="tool-num">3</span>Convert</h3>
+          <div class="tool-actions">
+            <button type="button" class="btn btn-primary" id="aud-go" disabled>✨ Convert now</button>
+            <button type="button" class="btn btn-light" id="aud-dl" disabled>⬇ Download all</button>
+            <button type="button" class="btn btn-light" id="aud-clear" disabled>🗑 Clear</button>
+          </div>
+          <div class="bar" id="aud-bar"><i></i></div>
+          <ul class="tool-results" id="aud-results" aria-live="polite"></ul>
+        </div>
+      </div>
+
+      <div class="tool-more">
+        <div><strong>🔒 Private</strong>Files never leave your device.</div>
+        <div><strong>⚡ Fast</strong>Converted right in your browser.</div>
+        <div><strong>🆓 Free</strong>No sign-up, no watermark.</div>
+        <div><strong>📱 Mobile friendly</strong>Works on phone, tablet and PC.</div>
       </div>
 
       <p class="tool-note">Only convert files you own or have permission to use. Large files may take a little while on slower phones.</p>
