@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Image Converter & Audio Converter | Sharma Digital</title>
+  <meta name="description" content="Free online image converter (JPG, PNG, WebP) and audio converter (MP3, WAV). Files are converted in your browser and never uploaded.">
+  <link rel="canonical" href="https://sharmaganesh12.com.np/tools.html">
+  <meta name="theme-color" content="#082b59">
+  <meta name="google-adsense-account" content="ca-pub-2225749207713778">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="brand">
+      <img src="logo.jpg" alt="Sharma Digital logo" width="48" height="48">
+      <span>Sharma Digital</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="tools.html" aria-current="page">Tools</a>
+      <a href="videos.html">Videos</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <h1>Free Online Converters</h1>
+  <p>Convert images and audio right in your browser. Your files stay on your device &mdash; nothing is uploaded.</p>
+</section>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+
+      <div class="tool-tabs" role="tablist" aria-label="Choose a tool">
+        <button type="button" role="tab" id="tab-image" aria-selected="true" aria-controls="panel-image">Image Converter</button>
+        <button type="button" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio">Audio Converter</button>
+      </div>
+
+      <!-- IMAGE CONVERTER -->
+      <div class="tool-box" id="panel-image" role="tabpanel" aria-labelledby="tab-image">
+        <div class="tool-step">
+          <span class="tool-num">1</span>
+          <label class="tool-open">
+            Open images
+            <input type="file" id="img-file" accept="image/*" multiple hidden>
+          </label>
+          <span class="tool-hint" id="img-hint">or drop files here &middot; JPG, PNG, WebP, GIF, BMP</span>
+        </div>
+        <div class="tool-step">
+          <span class="tool-num">2</span>
+          <div class="seg" id="img-format" role="group" aria-label="Output format">
+            <button type="button" data-v="image/jpeg" aria-pressed="true">jpg</button>
+            <button type="button" data-v="image/png" aria-pressed="false">png</button>
+            <button type="button" data-v="image/webp" aria-pressed="false">webp</button>
+          </div>
+        </div>
+        <div class="tool-opts">
+          <label>Quality <output id="img-q-out">85%</output>
+            <input type="range" id="img-q" min="30" max="100" value="85">
+          </label>
+          <label>Max width (px, optional)
+            <input type="number" id="img-w" min="16" max="8000" placeholder="original">
+          </label>
+        </div>
+        <button type="button" class="btn btn-primary tool-go" id="img-go" disabled>Convert</button>
+        <ul class="tool-results" id="img-results" aria-live="polite"></ul>
+      </div>
+
+      <!-- AUDIO CONVERTER -->
+      <div class="tool-box" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" hidden>
+        <div class="tool-step">
+          <span class="tool-num">1</span>
+          <label class="tool-open">
+            Open files
+            <input type="file" id="aud-file" accept="audio/*,video/*" multiple hidden>
+          </label>
+          <span class="tool-hint" id="aud-hint">or drop files here &middot; audio, or a video to extract its sound</span>
+        </div>
+        <div class="tool-step">
+          <span class="tool-num">2</span>
+          <div class="seg" id="aud-format" role="group" aria-label="Output format">
+            <button type="button" data-v="mp3" aria-pressed="true">mp3</button>
+            <button type="button" data-v="wav" aria-pressed="false">wav</button>
+          </div>
+        </div>
+        <div class="tool-opts">
+          <label>Quality (MP3)
+            <select id="aud-q">
+              <option value="64">Economy &ndash; 64 kbps</option>
+              <option value="128" selected>Standard &ndash; 128 kbps</option>
+              <option value="192">Good &ndash; 192 kbps</option>
+              <option value="320">Best &ndash; 320 kbps</option>
+            </select>
+          </label>
+        </div>
+        <button type="button" class="btn btn-primary tool-go" id="aud-go" disabled>Convert</button>
+        <ul class="tool-results" id="aud-results" aria-live="polite"></ul>
+      </div>
+
+      <p class="tool-note">Only convert files you own or have permission to use. Large files may take a little while on slower phones.</p>
+    </div>
+  </section>
+
+  <div class="container ad-container" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2225749207713778" data-ad-slot="9238621684" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title"><h2>How it works</h2></div>
+      <div class="faq">
+        <details><summary>Are my files uploaded anywhere?</summary><p>No. Conversion happens inside your browser, so your photos and audio never leave your device.</p></details>
+        <details><summary>Which formats are supported?</summary><p>Images: JPG, PNG and WebP output from most common image types. Audio: MP3 and WAV output from most audio files, and sound can be extracted from many video files.</p></details>
+        <details><summary>Why is my result larger than the original?</summary><p>PNG and WAV are lossless and usually bigger. Choose JPG, WebP or MP3 with a lower quality for smaller files.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>Sharma Digital</h3><p>Your digital growth partner in Nepal. Helping businesses, creators and artists grow online.</p></div>
+      <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="tools.html">Free Tools</a><a href="videos.html">Videos</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div>
+      <div><h3>Legal</h3><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+      <div><h3>Contact</h3><p>sharmadigitalnp@gmail.com</p><p>+977 9807538022</p><a href="https://www.youtube.com/@sharmadigitalnp" target="_blank" rel="noopener">YouTube: @sharmadigitalnp</a></div>
+    </div>
+    <div class="copyright">&copy; <span id="year">2026</span> Sharma Digital. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/9779807538022" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js"></script>
+<script src="site.js"></script>
+<script src="tools.js"></script>
+</body>
+</html>
