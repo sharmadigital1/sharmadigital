@@ -50,6 +50,12 @@
         <button type="button" class="tool-pick" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio">
           <span class="ic" aria-hidden="true">🎧</span><span><strong>Audio Converter</strong><small>MP3 &middot; WAV, or sound from a video</small></span>
         </button>
+        <button type="button" class="tool-pick" role="tab" id="tab-bg" aria-selected="false" aria-controls="panel-bg">
+          <span class="ic" aria-hidden="true">✂️</span><span><strong>Background Remover</strong><small>Transparent or colour background</small></span>
+        </button>
+        <button type="button" class="tool-pick" role="tab" id="tab-txt" aria-selected="false" aria-controls="panel-txt">
+          <span class="ic" aria-hidden="true">🧽</span><span><strong>Text Remover</strong><small>Brush over text to erase it</small></span>
+        </button>
       </div>
 
       <!-- IMAGE -->
@@ -86,6 +92,8 @@
             <button type="button" data-v="720" aria-pressed="false">720 px</button>
             <button type="button" data-v="500" aria-pressed="false">500 px</button>
           </div>
+          <div class="rowlabel">Custom resize in px (leave one blank to keep shape)</div>
+          <div class="dims"><input type="number" id="img-w" min="1" max="8000" placeholder="Width" aria-label="Width in pixels"> × <input type="number" id="img-h" min="1" max="8000" placeholder="Height" aria-label="Height in pixels"></div>
         </div>
         <div class="tool-sec">
           <h3><span class="tool-num">3</span>Convert</h3>
@@ -141,6 +149,33 @@
         </div>
       </div>
 
+      <div class="tool-box" id="panel-bg" role="tabpanel" aria-labelledby="tab-bg" hidden>
+        <div class="tool-sec">
+          <label class="rowlabel" for="bg-file">Choose a photo</label><input type="file" id="bg-file" accept="image/*">
+          <label class="rowlabel" for="bg-mode">Photo type</label>
+          <select id="bg-mode"><option value="ai">Person / portrait (AI)</option><option value="plain">Logo or product on a plain background</option></select>
+          <label class="rowlabel" for="bg-tol">Strength (plain background only)</label><input type="range" id="bg-tol" min="5" max="120" value="40">
+          <label class="rowlabel" for="bg-color">New background</label>
+          <select id="bg-color"><option value="">Transparent</option><option value="#ffffff">White</option><option value="#1e6fd9">Blue</option><option value="#d62828">Red</option></select>
+        </div>
+        <div class="tool-sec">
+          <div class="tool-actions"><button type="button" class="btn btn-primary" id="bg-go" disabled>Remove background</button><a class="btn btn-light" id="bg-dl" hidden>Download PNG</a></div>
+          <p id="bg-msg" class="tool-note" role="status"></p><canvas id="bg-view" class="edit-canvas checker" hidden></canvas>
+        </div>
+      </div>
+
+      <div class="tool-box" id="panel-txt" role="tabpanel" aria-labelledby="tab-txt" hidden>
+        <div class="tool-sec">
+          <label class="rowlabel" for="txt-file">Choose a photo</label><input type="file" id="txt-file" accept="image/*">
+          <label class="rowlabel" for="txt-brush">Brush size</label><input type="range" id="txt-brush" min="5" max="80" value="24">
+          <p class="tool-note">Paint over the text, then press Erase. Works best on plain or soft backgrounds.</p>
+          <canvas id="txt-view" class="edit-canvas" hidden></canvas>
+        </div>
+        <div class="tool-sec">
+          <div class="tool-actions"><button type="button" class="btn btn-primary" id="txt-go" disabled>Erase painted area</button><button type="button" class="btn btn-light" id="txt-undo" disabled>Undo</button><a class="btn btn-light" id="txt-dl" hidden>Download PNG</a></div>
+        </div>
+      </div>
+
       <div class="tool-more">
         <div><strong>🔒 Private</strong>Files never leave your device.</div>
         <div><strong>⚡ Fast</strong>Converted right in your browser.</div>
@@ -186,6 +221,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js"></script>
 <script src="site.js"></script>
+<script src="image-edit.js" defer></script>
 <script src="tools.js"></script>
 </body>
 </html>

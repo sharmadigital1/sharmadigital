@@ -419,3 +419,10 @@ body { padding-bottom: 0; }
 .tool-more div { background: #fff; border: 1px solid #e1e9f5; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #53647b; }
 .tool-more strong { display: block; color: #123b72; font-size: 14px; margin-bottom: 2px; }
 @media (max-width: 650px) { .tool-picker { grid-template-columns: 1fr; } .tool-sec { padding: 18px; } }
+
+.dims{display:flex;gap:8px;align-items:center}.dims input{width:130px;max-width:40%}
+.dims input,.tool-box select{padding:8px 10px;border:1px solid #b9d3f2;border-radius:8px;font-size:14px}
+.tool-box label.rowlabel{display:block}.tool-box input[type=file],.tool-box select{max-width:100%}
+.edit-canvas{display:block;max-width:100%;height:auto;margin:12px auto 0}
+#txt-view{touch-action:none;cursor:crosshair}
+.checker{background:repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/20px 20px}

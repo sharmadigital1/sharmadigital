@@ -71,7 +71,7 @@
   }
 
   /* tabs */
-  var tabs = { image: [$("tab-image"), $("panel-image")], audio: [$("tab-audio"), $("panel-audio")] };
+  var tabs = { image: [$("tab-image"), $("panel-image")], audio: [$("tab-audio"), $("panel-audio")], bg: [$("tab-bg"), $("panel-bg")], txt: [$("tab-txt"), $("panel-txt")] };
   Object.keys(tabs).forEach(function (k) {
     tabs[k][0].addEventListener("click", function () {
       Object.keys(tabs).forEach(function (j) { tabs[j][0].setAttribute("aria-selected", j === k ? "true" : "false"); tabs[j][1].hidden = j !== k; });
@@ -93,6 +93,12 @@
     var ext = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" }[type];
     var im = await loadImage(f), w = im.naturalWidth, h = im.naturalHeight;
     if (maxW && w > maxW) { h = Math.round(h * maxW / w); w = maxW; }
+    var cw = parseInt($("img-w").value, 10), ch = parseInt($("img-h").value, 10);
+    if (cw > 0 || ch > 0) {
+      var nw = im.naturalWidth, nh = im.naturalHeight;
+      w = cw > 0 ? cw : Math.max(1, Math.round(nw * ch / nh));
+      h = ch > 0 ? ch : Math.max(1, Math.round(nh * cw / nw));
+    }
     var c = document.createElement("canvas"); c.width = w; c.height = h;
     var ctx = c.getContext("2d");
     if (type === "image/jpeg") { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h); }
