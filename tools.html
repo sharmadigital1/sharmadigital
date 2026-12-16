@@ -3,33 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.className="js";</script>
   <title>Free Image Converter & Audio Converter | Sharma Digital</title>
-  <meta name="description" content="Free online image converter (JPG, PNG, WebP) and audio converter (MP3, WAV). Files are converted in your browser and never uploaded.">
-  <link rel="canonical" href="https://sharmaganesh12.com.np/tools.html">
+  <meta name="description" content="Free online image converter (JPG, PNG, WebP) and audio converter (MP3, WAV) with background remover and text remover. Files are processed in your browser and never uploaded.">
+  <link rel="canonical" href="https://sharmaganesh12.com.np/tools">
   <meta name="theme-color" content="#082b59">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sharma Digital">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Free Image Converter & Audio Converter | Sharma Digital">
+  <meta property="og:description" content="Free online image converter (JPG, PNG, WebP) and audio converter (MP3, WAV) with background remover and text remover. Files are processed in your browser and never uploaded.">
+  <meta property="og:url" content="https://sharmaganesh12.com.np/tools">
+  <meta property="og:image" content="https://sharmaganesh12.com.np/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Image Converter & Audio Converter | Sharma Digital">
+  <meta name="twitter:description" content="Free online image converter (JPG, PNG, WebP) and audio converter (MP3, WAV) with background remover and text remover. Files are processed in your browser and never uploaded.">
+  <meta name="twitter:image" content="https://sharmaganesh12.com.np/logo.jpg">
   <meta name="google-adsense-account" content="ca-pub-2225749207713778">
+
   <link rel="icon" type="image/jpeg" href="logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778" crossorigin="anonymous"></script>
+
+  <!-- Google AdSense Auto Ads: single script, loaded once per page -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778"
+    crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are my files uploaded anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The image and audio converters, the plain-background remover and the text remover all work inside your browser, so your photos and recordings stay on your device. The only network request is loading the page and its helper scripts. The first time you use the AI portrait background remover, your browser also downloads a model file from a public CDN; your photo itself is still processed locally."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which formats can I convert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Images can be opened from most common formats (JPG, PNG, WebP, GIF and BMP) and saved as JPG, PNG or WebP. Audio can be saved as MP3 or WAV from most audio files, and the sound track of many video files can be extracted in the same way. Exact support depends on what your browser can decode."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my converted file bigger than the original?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PNG and WAV are lossless formats and are usually much larger than JPG, WebP or MP3. If you need a smaller file, choose JPG or WebP for images and MP3 for audio, lower the quality setting, and reduce the image width."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will converting a JPG to PNG or an MP3 to WAV improve the quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Detail that was discarded by lossy compression cannot be recovered. The new file will be larger but not better. For the best result, always convert from the original, highest-quality file you have."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What quality setting should I use for images?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For most photos, 75% to 90% gives a result that looks almost identical to the original at a much smaller size. Use 50% only for small thumbnails, and 100% when you plan to edit the image again. The quality slider does not change PNG output because PNG is lossless."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What audio bitrate should I choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use 64 kbps for spoken-word clips, 128 kbps for everyday listening, 192 kbps for good music quality and 320 kbps for the best MP3 quality. Choose mono for a single voice to halve the file size. If you are submitting a song to a music distributor, upload a WAV file, not an MP3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a file size limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no fixed limit, but your device's memory and speed decide what is practical. Very large photos or long audio files may take a while on older phones. Converting one file at a time, or reducing the image width first, helps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the tool work on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The converters are designed to work on phones, tablets and computers in current versions of Chrome, Edge, Firefox and Safari. If a feature does not work, update your browser and try again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I convert iPhone HEIC photos or animated GIFs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HEIC support depends on your browser and device; if the file will not open, change your phone's camera format setting to “Most Compatible” or export the photo as JPG first. Animated GIFs are converted as a single still frame."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it really free? Do the results have a watermark?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the tools are free to use, need no sign-up and never add a watermark. Please only process files that you own or have permission to use."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container navbar">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <img src="logo.jpg" alt="Sharma Digital logo" width="48" height="48">
       <span>Sharma Digital</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="index.html#services">Services</a>
-      <a href="tools.html" aria-current="page">Tools</a>
-      <a href="videos.html">Videos</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools" aria-current="page">Tools</a>
+      <a href="/videos">Videos</a>
+      <a href="/blog">Blog</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -187,20 +293,141 @@
     </div>
   </section>
 
-  <div class="container ad-container" aria-label="Advertisement">
-    <span class="ad-label">Advertisement</span>
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2225749207713778" data-ad-slot="9238621684" data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-
-  <section class="section section-alt">
+  <section class="section section-white" id="how-to-use">
     <div class="container">
-      <div class="section-title"><h2>How it works</h2></div>
-      <div class="faq">
-        <details><summary>Are my files uploaded anywhere?</summary><p>No. Conversion happens inside your browser, so your photos and audio never leave your device.</p></details>
-        <details><summary>Which formats are supported?</summary><p>Images: JPG, PNG and WebP output from most common image types. Audio: MP3 and WAV output from most audio files, and sound can be extracted from many video files.</p></details>
-        <details><summary>Why is my result larger than the original?</summary><p>PNG and WAV are lossless and usually bigger. Choose JPG, WebP or MP3 with a lower quality for smaller files.</p></details>
+      <div class="section-title">
+        <h2>How to Use the Free Converters</h2>
+        <p>Every tool on this page follows the same simple pattern: choose a file, adjust the settings, convert and download. Here is the short version for each one.</p>
       </div>
+      <div class="howto-grid">
+        <div class="howto-card">
+          <h3><span aria-hidden="true">🖼️</span> Image Converter</h3>
+          <ol>
+            <li>Select the <strong>Image Converter</strong> tab, then press <em>Open images</em> or drag your pictures into the box. You can add several files at once.</li>
+            <li>Choose the output format: <strong>JPG</strong>, <strong>PNG</strong> or <strong>WebP</strong>.</li>
+            <li>Pick a quality level from Small (50%) to Best (100%), and optionally a width such as 1080 px. For an exact size, type a width and height in pixels; leave one blank to keep the original proportions.</li>
+            <li>Press <em>Convert now</em> and wait for the progress bar to finish.</li>
+            <li>Download each file separately or use <em>Download all</em>.</li>
+          </ol>
+        </div>
+        <div class="howto-card">
+          <h3><span aria-hidden="true">🎧</span> Audio Converter</h3>
+          <ol>
+            <li>Open the <strong>Audio Converter</strong> tab and add one or more audio files. You can also add a video to take its sound track.</li>
+            <li>Choose <strong>MP3</strong> for small files or <strong>WAV</strong> for uncompressed audio.</li>
+            <li>For MP3, select a bitrate (64, 128, 192 or 320 kbps) and decide between stereo and mono.</li>
+            <li>Press <em>Convert now</em>, then download the result.</li>
+          </ol>
+          <p>Tip: use mono and 64&ndash;96 kbps for voice recordings and podcasts.</p>
+        </div>
+        <div class="howto-card">
+          <h3><span aria-hidden="true">✂️</span> Background Remover</h3>
+          <ol>
+            <li>Open the <strong>Background Remover</strong> tab and choose a photo.</li>
+            <li>Select the photo type: <em>Person / portrait (AI)</em> for people, or <em>Logo or product on a plain background</em> for simple backgrounds.</li>
+            <li>For plain backgrounds, adjust the <em>Strength</em> slider until the edges look clean. Then choose Transparent, White, Blue or Red as the new background.</li>
+            <li>Press <em>Remove background</em> and download the PNG.</li>
+          </ol>
+          <p>The AI mode downloads a model the first time you use it, so keep your internet connection on.</p>
+        </div>
+        <div class="howto-card">
+          <h3><span aria-hidden="true">🧽</span> Text Remover</h3>
+          <ol>
+            <li>Open the <strong>Text Remover</strong> tab and choose a photo.</li>
+            <li>Set the brush size with the slider.</li>
+            <li>Paint over the unwanted text or mark on the image.</li>
+            <li>Press <em>Erase painted area</em>. Use <em>Undo</em> if you are not happy, then download the PNG.</li>
+          </ol>
+          <p>It works best on plain or softly blurred backgrounds. Only edit images you have the right to change.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="formats">
+    <div class="container">
+      <div class="section-title">
+        <h2>Supported Formats &amp; Quality Tips</h2>
+        <p>Picking the right format matters as much as the quality slider. Use this table to decide quickly.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption class="sr-only" style="position:absolute;left:-9999px">Supported file formats and when to use them</caption>
+          <thead><tr><th scope="col">Format</th><th scope="col">Type</th><th scope="col">Best for</th><th scope="col">Quality tip</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">JPG</th><td>Image, lossy</td><td>Photographs, social media posts, email attachments</td><td>Use 75&ndash;90% quality. No transparency.</td></tr>
+            <tr><th scope="row">PNG</th><td>Image, lossless</td><td>Logos, icons, screenshots, graphics with sharp text or transparency</td><td>Files are larger. Avoid it for ordinary photos.</td></tr>
+            <tr><th scope="row">WebP</th><td>Image, lossy or lossless</td><td>Websites and modern apps that need small files</td><td>Usually the smallest option. Keep a JPG copy for older software.</td></tr>
+            <tr><th scope="row">GIF / BMP</th><td>Image, input only</td><td>Old pictures you want to convert to a modern format</td><td>Animated GIFs become a single still frame.</td></tr>
+            <tr><th scope="row">MP3</th><td>Audio, lossy</td><td>Sharing, podcasts, previews, website audio</td><td>128 kbps for everyday use, 192&ndash;320 kbps for music, mono for voice.</td></tr>
+            <tr><th scope="row">WAV</th><td>Audio, uncompressed</td><td>Editing, mastering, submitting songs to distributors</td><td>About 10 MB per minute of CD-quality stereo. Keep it as your master.</td></tr>
+            <tr><th scope="row">MP4 and other video</th><td>Input only</td><td>Taking the sound track out of a video as MP3 or WAV</td><td>Support depends on your browser's built-in decoders.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tips-card">
+          <h3>Image tips</h3>
+          <ul>
+            <li>Resize first: a web image rarely needs to be wider than 1200&ndash;1600 px.</li>
+            <li>Use JPG or WebP for photos and PNG for logos or screenshots.</li>
+            <li>Always keep your original file and convert from it, not from a previous conversion.</li>
+            <li>Check faces and text at 100% zoom before you publish.</li>
+            <li>Useful sizes: 1080 px for social posts, 1280 &times; 720 for YouTube thumbnails, 1200 &times; 630 for link previews.</li>
+          </ul>
+        </div>
+        <div class="tips-card">
+          <h3>Audio tips</h3>
+          <ul>
+            <li>Record or export a WAV master, then create MP3 copies for sharing.</li>
+            <li>Never convert an MP3 back to WAV expecting better sound.</li>
+            <li>Trim silence at the start and end before converting.</li>
+            <li>Music distributors usually require WAV, not MP3.</li>
+            <li>Check the result with headphones before sending it out.</li>
+          </ul>
+        </div>
+        <div class="tips-card">
+          <h3>Background &amp; text removal tips</h3>
+          <ul>
+            <li>Start with a sharp photo with good, even lighting.</li>
+            <li>Use the AI mode for people and the plain mode for logos or products on a single-colour background.</li>
+            <li>Paint slightly beyond the edges of the text for a cleaner erase.</li>
+            <li>Save the result as PNG to keep transparency.</li>
+            <li>Respect copyright: edit only images you own or have permission to modify.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="prose center" style="margin-top:28px">Want a deeper explanation? Read our full guide: <a href="/blog#optimize-images-audio-web">How to Optimize Images and Audio for Web &amp; Social Media</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-white" id="privacy">
+    <div class="container prose">
+      <div class="section-title">
+        <h2>Private, Fast and Free</h2>
+      </div>
+      <p>Many online converters upload your files to a remote server, where you cannot control what happens to them. Our tools take a different approach: the work is done by your own browser, on your own device. That means your family photos, ID scans and unreleased songs are not sent to us or to anyone else, and conversions start immediately without waiting for an upload.</p>
+      <p>Because everything runs locally, speed depends on your device. A modern phone handles a typical photo in a moment, while a long audio file or a very large image may take longer. If something looks stuck, try a smaller file, close other tabs or refresh the page. For more on how we handle information, see our <a href="/privacy-policy">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-title"><h2>Frequently Asked Questions</h2><p>Quick answers about formats, quality and privacy.</p></div>
+      <div class="faq">
+        <details><summary>Are my files uploaded anywhere?</summary><p>No. The image and audio converters, the plain-background remover and the text remover all work inside your browser, so your photos and recordings stay on your device. The only network request is loading the page and its helper scripts. The first time you use the AI portrait background remover, your browser also downloads a model file from a public CDN; your photo itself is still processed locally.</p></details>
+        <details><summary>Which formats can I convert?</summary><p>Images can be opened from most common formats (JPG, PNG, WebP, GIF and BMP) and saved as JPG, PNG or WebP. Audio can be saved as MP3 or WAV from most audio files, and the sound track of many video files can be extracted in the same way. Exact support depends on what your browser can decode.</p></details>
+        <details><summary>Why is my converted file bigger than the original?</summary><p>PNG and WAV are lossless formats and are usually much larger than JPG, WebP or MP3. If you need a smaller file, choose JPG or WebP for images and MP3 for audio, lower the quality setting, and reduce the image width.</p></details>
+        <details><summary>Will converting a JPG to PNG or an MP3 to WAV improve the quality?</summary><p>No. Detail that was discarded by lossy compression cannot be recovered. The new file will be larger but not better. For the best result, always convert from the original, highest-quality file you have.</p></details>
+        <details><summary>What quality setting should I use for images?</summary><p>For most photos, 75% to 90% gives a result that looks almost identical to the original at a much smaller size. Use 50% only for small thumbnails, and 100% when you plan to edit the image again. The quality slider does not change PNG output because PNG is lossless.</p></details>
+        <details><summary>What audio bitrate should I choose?</summary><p>Use 64 kbps for spoken-word clips, 128 kbps for everyday listening, 192 kbps for good music quality and 320 kbps for the best MP3 quality. Choose mono for a single voice to halve the file size. If you are submitting a song to a music distributor, upload a WAV file, not an MP3.</p></details>
+        <details><summary>Is there a file size limit?</summary><p>There is no fixed limit, but your device's memory and speed decide what is practical. Very large photos or long audio files may take a while on older phones. Converting one file at a time, or reducing the image width first, helps.</p></details>
+        <details><summary>Does the tool work on my phone?</summary><p>Yes. The converters are designed to work on phones, tablets and computers in current versions of Chrome, Edge, Firefox and Safari. If a feature does not work, update your browser and try again.</p></details>
+        <details><summary>Can I convert iPhone HEIC photos or animated GIFs?</summary><p>HEIC support depends on your browser and device; if the file will not open, change your phone's camera format setting to “Most Compatible” or export the photo as JPG first. Animated GIFs are converted as a single still frame.</p></details>
+        <details><summary>Is it really free? Do the results have a watermark?</summary><p>Yes, the tools are free to use, need no sign-up and never add a watermark. Please only process files that you own or have permission to use.</p></details>
+      </div>
+      <p class="prose center" style="margin-top:28px">Need something the tools cannot do, such as a logo, a banner or a social media design? <a href="/contact">Contact Sharma Digital</a> or read our <a href="/blog">digital guides</a>.</p>
     </div>
   </section>
 </main>
@@ -208,12 +435,35 @@
 <footer>
   <div class="container">
     <div class="footer-grid">
-      <div><h3>Sharma Digital</h3><p>Your digital growth partner in Nepal. Helping businesses, creators and artists grow online.</p></div>
-      <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="tools.html">Free Tools</a><a href="videos.html">Videos</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div>
-      <div><h3>Legal</h3><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
-      <div><h3>Contact</h3><p>sharmadigitalnp@gmail.com</p><p>+977 9807538022</p><a href="https://www.youtube.com/@sharmadigitalnp" target="_blank" rel="noopener">YouTube: @sharmadigitalnp</a></div>
+      <div>
+        <h3>Sharma Digital</h3>
+        <p>Your digital growth partner in Nepal. Helping businesses, creators and artists grow online.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="/">Home</a>
+        <a href="/#services">Our Services</a>
+        <a href="/tools" aria-current="page">Free Tools</a>
+        <a href="/videos">Videos</a>
+        <a href="/blog">Blog</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>sharmadigitalnp@gmail.com</p>
+        <p>+977 9807538022</p>
+        <a href="https://www.youtube.com/@sharmadigitalnp" target="_blank" rel="noopener">YouTube: @sharmadigitalnp</a>
+      </div>
     </div>
-    <div class="copyright">&copy; <span id="year">2026</span> Sharma Digital. All rights reserved.</div>
+    <div class="copyright">
+      &copy; <span id="year">2026</span> Sharma Digital. All rights reserved.
+    </div>
   </div>
 </footer>
 

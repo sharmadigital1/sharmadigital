@@ -3,16 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.className="js";</script>
   <title>Videos | Sharma Digital</title>
   <meta name="description" content="Watch Sharma Digital videos on graphic design, digital marketing, YouTube services, music distribution, online forms and Facebook page setup.">
-  <link rel="canonical" href="https://sharmaganesh12.com.np/videos.html">
+  <link rel="canonical" href="https://sharmaganesh12.com.np/videos">
   <meta name="theme-color" content="#082b59">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sharma Digital">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Videos | Sharma Digital">
   <meta property="og:description" content="Watch Sharma Digital videos on graphic design, digital marketing, YouTube services, music distribution, online forms and Facebook page setup.">
-  <meta property="og:url" content="https://sharmaganesh12.com.np/videos.html">
+  <meta property="og:url" content="https://sharmaganesh12.com.np/videos">
   <meta property="og:image" content="https://sharmaganesh12.com.np/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Videos | Sharma Digital">
+  <meta name="twitter:description" content="Watch Sharma Digital videos on graphic design, digital marketing, YouTube services, music distribution, online forms and Facebook page setup.">
+  <meta name="twitter:image" content="https://sharmaganesh12.com.np/logo.jpg">
   <meta name="google-adsense-account" content="ca-pub-2225749207713778">
 
   <link rel="icon" type="image/jpeg" href="logo.jpg">
@@ -21,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
-  <!-- Google AdSense: keep this script only once per page -->
+  <!-- Google AdSense Auto Ads: single script, loaded once per page -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778"
     crossorigin="anonymous"></script>
 </head>
@@ -29,17 +35,19 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container navbar">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <img src="logo.jpg" alt="Sharma Digital logo" width="48" height="48">
       <span>Sharma Digital</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="index.html#services">Services</a>
-      <a href="tools.html">Tools</a>
-      <a href="videos.html" aria-current="page">Videos</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools">Tools</a>
+      <a href="/videos" aria-current="page">Videos</a>
+      <a href="/blog">Blog</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -56,6 +64,7 @@
         <h2>Latest Uploads</h2>
         <p>Newest videos from our YouTube channel, @sharmadigitalnp.</p>
       </div>
+      <p class="prose center" style="margin-bottom:22px">Sharma Digital publishes practical tutorials for business owners, creators and students in Nepal. The player below streams our newest uploads one after another. Nothing from YouTube loads until you press play, which keeps this page fast and respects your privacy.</p>
       <div class="video-feature">
       <div class="yt-frame">
         <button type="button" class="yt-facade" data-yt-playlist="UUKayusSEoQoP_4qu09GyxKw" aria-label="Play the latest Sharma Digital videos">
@@ -71,86 +80,135 @@
     </div>
   </section>
 
-  <!-- AdSense Ad Unit -->
-  <div class="container ad-container" aria-label="Advertisement">
-    <span class="ad-label">Advertisement</span>
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2225749207713778"
-      data-ad-slot="9238621684"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
-  </div>
-
   <section class="section section-alt">
     <div class="container">
       <div class="section-title">
         <h2>Videos by Topic</h2>
-        <p>Pick a topic that matches the service you need.</p>
+        <p>Each topic includes a short introduction, the videos themselves and the key points to remember. Pick the one that matches what you need.</p>
       </div>
       <div class="topic-nav"><a href="#graphic">Graphic Design</a><a href="#marketing">Digital Marketing</a><a href="#youtube">YouTube Services</a><a href="#music">Music Distribution</a><a href="#forms">Online Forms</a><a href="#facebook">Facebook</a><a href="#apps">Apps &amp; Tech Tips</a></div>
 
       <section class="topic-block" id="graphic">
         <h2>Graphic Design</h2>
-        <p>Banner, logo and social media post design: ideas, tools and step-by-step edits.</p>
+        <p class="topic-intro">Good design is the fastest way to make a small business look established. These tutorials show practical, beginner-friendly workflows using free online tools, so you can create banners, social media posts and simple logos without paid software or design training.</p>
+        <p class="topic-intro">Start with the Pixlr tutorial below to get comfortable with a free browser-based editor, then apply the layout, colour and typography ideas from our written guide to your own posts.</p>
         <div class="video-grid" data-topic="graphic" data-query="graphic design"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Begin each design with one clear message and one call to action.</li>
+            <li>Keep strong contrast between text and background so it stays readable on a phone.</li>
+            <li>Free editors such as Pixlr are enough to produce professional-looking social graphics.</li>
+            <li>Export at the correct size for each platform to avoid blurry or cropped results.</li>
+          </ul>
+          <a class="more" href="/blog#social-media-banner-design-principles">Read: Graphic Design Principles for High-Converting Social Media Banners &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="marketing">
         <h2>Digital Marketing</h2>
-        <p>Google Ads, Facebook Ads and social media marketing for small businesses.</p>
+        <p class="topic-intro">Digital marketing means promoting your business where customers already spend time: Facebook, YouTube, Google Search and messaging apps. For a small business in Nepal it is one of the most affordable and measurable ways to find new customers.</p>
+        <p class="topic-intro">New marketing videos are added to our YouTube channel regularly. Until you find the topic you need, our written guides cover the fundamentals, including how to start on a small budget and how to choose between Google Ads and Facebook Ads.</p>
         <div class="video-grid" data-topic="marketing" data-query="digital marketing"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Set one goal at a time, such as more messages, calls or orders.</li>
+            <li>Google Ads reaches people who are already searching; Facebook Ads helps people discover you.</li>
+            <li>Track results monthly and put more budget behind what works.</li>
+            <li>Reply to customer messages quickly, because slow responses waste ad spend.</li>
+          </ul>
+          <a class="more" href="/blog#digital-marketing-small-business-nepal">Read: Why Digital Marketing is Essential for Small Businesses in Nepal &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="youtube">
         <h2>YouTube Services</h2>
-        <p>Setting up a channel, branding, video promotion and growth tips.</p>
+        <p class="topic-intro">A well-set-up YouTube channel makes it easier for viewers to trust you and for YouTube to recommend your videos. This section covers the first steps: creating a channel, choosing a clear name and handle, adding a banner and profile picture, and preparing for your first upload.</p>
+        <p class="topic-intro">Watch the channel creation walkthrough below, then use our YouTube SEO guide to write titles, thumbnails and descriptions that help your videos get found.</p>
         <div class="video-grid" data-topic="youtube" data-query="youtube channel"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Choose a channel name and handle that are short, memorable and match your brand.</li>
+            <li>Add a banner, logo and an About section that explain who the channel is for.</li>
+            <li>Consistent uploads matter more than occasional bursts of videos.</li>
+            <li>Use clear titles, readable thumbnails and descriptions with timestamps.</li>
+          </ul>
+          <a class="more" href="/blog#youtube-seo-beginners">Read: YouTube SEO Tips for Beginners to Grow a Channel Fast &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="music">
         <h2>Music Distribution</h2>
-        <p>How to release music on streaming platforms and promote your songs.</p>
+        <p class="topic-intro">Artists no longer need a label to reach listeners on Spotify, Apple Music, YouTube Music and TikTok. A distributor delivers your song to the stores, collects royalties and pays you, while you stay in control of your music.</p>
+        <p class="topic-intro">The first video explains the release process step by step. The second looks at generating songs with AI tools; if you plan to publish AI-assisted music, check each tool's licence terms and your distributor's policy on AI content first.</p>
         <div class="video-grid" data-topic="music" data-query="music distribution"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Prepare a lossless WAV master, square cover art and accurate metadata before you upload.</li>
+            <li>Your distributor assigns ISRC and UPC codes that identify the recording and the release.</li>
+            <li>Schedule the release a few weeks ahead so you have time to promote it and pitch to playlists.</li>
+            <li>Never buy fake streams; platforms detect them and can remove your music.</li>
+          </ul>
+          <a class="more" href="/blog#release-music-spotify-apple-tiktok">Read: Complete Guide to Releasing Music on Spotify, Apple Music & TikTok &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="forms">
         <h2>Online Forms</h2>
-        <p>Guides for filling and submitting online applications correctly.</p>
+        <p class="topic-intro">From exam registrations and job applications to scholarship portals and passport appointments, many essential services in Nepal now start with an online form. A small mistake in a name, date or uploaded file can delay or cancel an application.</p>
+        <p class="topic-intro">Guides on this topic are being added to our channel. In the meantime, our written checklist walks you through preparing documents, verifying official websites, reviewing before submission and paying safely.</p>
         <div class="video-grid" data-topic="forms" data-query="online form"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Collect documents and read the official notice before you open the form.</li>
+            <li>Enter details exactly as they appear on your certificates and citizenship card.</li>
+            <li>Confirm the website is official and never share OTPs or passwords.</li>
+            <li>Save the confirmation page, payment voucher and admit card as PDFs.</li>
+          </ul>
+          <a class="more" href="/blog#fill-online-forms-safely">Read: Best Practices for Filling Out Online Applications Safely &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="facebook">
         <h2>Facebook</h2>
-        <p>Facebook page setup, management and useful tips such as downloading videos.</p>
+        <p class="topic-intro">Facebook remains the most important platform for many Nepali shops and service providers. A complete, active Page lets customers find your address, read reviews and message you directly, all without a website.</p>
+        <p class="topic-intro">The video below shows how to save a Facebook video for offline viewing. Only download content that you own or have permission to use, and respect the original creator's rights when you re-share anything.</p>
         <div class="video-grid" data-topic="facebook" data-query="facebook page"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Use a Facebook Page, not a personal profile, to represent your business.</li>
+            <li>Complete every About field and keep your name, address and phone number consistent.</li>
+            <li>Turn on Messenger replies and add a WhatsApp or Send Message button.</li>
+            <li>Do not reuse other people's videos without permission.</li>
+          </ul>
+          <a class="more" href="/blog#facebook-business-page-nepal">Read: How to Create and Optimize a Facebook Business Page in Nepal &rarr;</a>
+        </div>
       </section>
 
       <section class="topic-block" id="apps">
         <h2>Apps &amp; Tech Tips</h2>
-        <p>Step-by-step tutorials on making apps and using handy online tools.</p>
+        <p class="topic-intro">Technology skills open up new opportunities for students, freelancers and small businesses. These tutorials explain how apps are built and how to use handy online tools, in plain language and at a beginner's pace.</p>
+        <p class="topic-intro">The Android app tutorial below introduces the main steps from idea to a working app. Before publishing anything publicly, remember that app stores expect a privacy policy and honest descriptions of what your app collects.</p>
         <div class="video-grid" data-topic="apps" data-query="android app"></div>
+        <div class="takeaways">
+          <h3>Key takeaways</h3>
+          <ul>
+            <li>Start with a clear idea and a small first version of your app.</li>
+            <li>Test on a real phone before sharing it with anyone.</li>
+            <li>App stores require a privacy policy if you collect any user data.</li>
+            <li>Free browser-based tools can handle many everyday image and audio jobs; see our converters.</li>
+          </ul>
+          <a class="more" href="/tools">Try: Free Image and Audio Converter &rarr;</a>
+        </div>
       </section>
-      <noscript><p class="center">Please enable JavaScript to play videos here, or watch them on <a href="https://www.youtube.com/@sharmadigitalnp">our YouTube channel</a>.</p></noscript>
+            <noscript><p class="center">Please enable JavaScript to play videos here, or watch them on <a href="https://www.youtube.com/@sharmadigitalnp">our YouTube channel</a>.</p></noscript>
     </div>
   </section>
-
-  <!-- AdSense Ad Unit -->
-  <div class="container ad-container" aria-label="Advertisement">
-    <span class="ad-label">Advertisement</span>
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2225749207713778"
-      data-ad-slot="9238621684"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
-  </div>
 
 </main>
 
@@ -163,16 +221,18 @@
       </div>
       <div>
         <h3>Quick Links</h3>
-        <a href="index.html">Home</a>
-        <a href="index.html#services">Our Services</a>
-        <a href="videos.html">Videos</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="/">Home</a>
+        <a href="/#services">Our Services</a>
+        <a href="/tools">Free Tools</a>
+        <a href="/videos" aria-current="page">Videos</a>
+        <a href="/blog">Blog</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
       </div>
       <div>
         <h3>Legal</h3>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
       </div>
       <div>
         <h3>Contact</h3>

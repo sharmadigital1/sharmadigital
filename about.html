@@ -3,16 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.className="js";</script>
   <title>About Us | Sharma Digital</title>
   <meta name="description" content="Learn about Sharma Digital, a Nepal-based digital service provider for businesses, creators and artists.">
-  <link rel="canonical" href="https://sharmaganesh12.com.np/about.html">
+  <link rel="canonical" href="https://sharmaganesh12.com.np/about">
   <meta name="theme-color" content="#082b59">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sharma Digital">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="About Us | Sharma Digital">
   <meta property="og:description" content="Learn about Sharma Digital, a Nepal-based digital service provider for businesses, creators and artists.">
-  <meta property="og:url" content="https://sharmaganesh12.com.np/about.html">
+  <meta property="og:url" content="https://sharmaganesh12.com.np/about">
   <meta property="og:image" content="https://sharmaganesh12.com.np/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About Us | Sharma Digital">
+  <meta name="twitter:description" content="Learn about Sharma Digital, a Nepal-based digital service provider for businesses, creators and artists.">
+  <meta name="twitter:image" content="https://sharmaganesh12.com.np/logo.jpg">
   <meta name="google-adsense-account" content="ca-pub-2225749207713778">
 
   <link rel="icon" type="image/jpeg" href="logo.jpg">
@@ -21,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
-  <!-- Google AdSense: keep this script only once per page -->
+  <!-- Google AdSense Auto Ads: single script, loaded once per page -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2225749207713778"
     crossorigin="anonymous"></script>
 </head>
@@ -29,17 +35,19 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="container navbar">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <img src="logo.jpg" alt="Sharma Digital logo" width="48" height="48">
       <span>Sharma Digital</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="index.html#services">Services</a>
-      <a href="tools.html">Tools</a>
-      <a href="videos.html">Videos</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="contact.html">Contact</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools">Tools</a>
+      <a href="/videos">Videos</a>
+      <a href="/blog">Blog</a>
+      <a href="/about" aria-current="page">About</a>
+      <a href="/contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -77,26 +85,29 @@
         <li>Online form filling and digital assistance</li>
       </ul>
 
+      <h2>Our Content &amp; Editorial Approach</h2>
+      <p>
+        Alongside our services we publish free guides, tutorials and tools. Our articles are written by the
+        Sharma Digital team from hands-on experience helping local businesses, creators and artists, and we
+        revise them when platforms change their rules or menus. We do not publish scraped or automatically
+        generated filler. If you spot an error or have a topic request, email
+        <a href="mailto:sharmadigitalnp@gmail.com">sharmadigitalnp@gmail.com</a> and we will look into it.
+      </p>
+
+      <h2>Explore the Website</h2>
+      <ul>
+        <li><a href="/blog">Blog</a>: eight in-depth guides on Facebook Pages, YouTube SEO, music distribution, advertising, design and safe online applications.</li>
+        <li><a href="/tools">Free Tools</a>: private, browser-based image and audio converters, background remover and text remover.</li>
+        <li><a href="/videos">Videos</a>: tutorials from our YouTube channel, organised by topic.</li>
+      </ul>
+
       <h2>Our Location</h2>
       <p>Tilottama-14, Jeetpur, Rupandehi, Nepal.</p>
 
-      <a href="videos.html" class="back-home">Watch Our Videos</a>
-      <a href="index.html" class="back-home">Back to Home</a>
+      <a href="/blog" class="back-home">Read Our Guides</a>
+      <a href="/videos" class="back-home">Watch Our Videos</a>
+      <a href="/" class="back-home">Back to Home</a>
     </div>
-  </div>
-
-  <!-- AdSense Ad Unit -->
-  <div class="container ad-container" aria-label="Advertisement">
-    <span class="ad-label">Advertisement</span>
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2225749207713778"
-      data-ad-slot="9238621684"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
   </div>
 
 </main>
@@ -110,16 +121,18 @@
       </div>
       <div>
         <h3>Quick Links</h3>
-        <a href="index.html">Home</a>
-        <a href="index.html#services">Our Services</a>
-        <a href="videos.html">Videos</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="/">Home</a>
+        <a href="/#services">Our Services</a>
+        <a href="/tools">Free Tools</a>
+        <a href="/videos">Videos</a>
+        <a href="/blog">Blog</a>
+        <a href="/about" aria-current="page">About Us</a>
+        <a href="/contact">Contact Us</a>
       </div>
       <div>
         <h3>Legal</h3>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
       </div>
       <div>
         <h3>Contact</h3>

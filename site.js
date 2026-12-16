@@ -4,6 +4,22 @@
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 
+  /* mobile navigation toggle */
+  var tg = document.querySelector(".nav-toggle");
+  var nv = document.getElementById("site-nav");
+  if (tg && nv) {
+    tg.addEventListener("click", function () {
+      var open = nv.classList.toggle("open");
+      tg.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nv.addEventListener("click", function (e) {
+      if (e.target.closest("a")) { nv.classList.remove("open"); tg.setAttribute("aria-expanded", "false"); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nv.classList.contains("open")) { nv.classList.remove("open"); tg.setAttribute("aria-expanded", "false"); tg.focus(); }
+    });
+  }
+
   var ALLOW = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
 
   function play(frame, src, title) {

@@ -1,21 +1,22 @@
-# 🌐 Sharma Digital
+# Sharma Digital
 
-A modern and professional digital agency website for **Sharma Digital**, showcasing services like Graphic Design, Digital Marketing, Music Distribution, and Video Editing.
+Static website for **Sharma Digital** (https://sharmaganesh12.com.np), a Nepal-based digital service provider.
 
----
+## Pages
 
-## 🚀 About Project
+| File | URL |
+| --- | --- |
+| `index.html` | `/` |
+| `blog.html` | `/blog` (8 long-form guides with a Quick Guide Directory) |
+| `tools.html` | `/tools` (image/audio converter, background remover, text remover + guides and FAQ) |
+| `videos.html` | `/videos` (topic-based video library) |
+| `about.html`, `contact.html` | `/about`, `/contact` |
+| `privacy-policy.html`, `terms.html` | `/privacy-policy`, `/terms` |
 
-Sharma Digital is a creative digital agency based in Nepal that helps businesses grow online through:
+## Notes
 
-- Website Development
-- Graphic Design
-- Digital Marketing
-- Music Distribution
-- Video Editing
-
-This website is built using **HTML and CSS** with a clean, modern, and responsive design.
-
----
-
-## 📁 Project Structure
+- Plain HTML, CSS and JavaScript. No build step; deploy by pushing to GitHub Pages.
+- Clean URLs (no `.html`) are used for all internal links and canonical tags.
+- Google AdSense Auto Ads: one `<script>` in the `<head>` of every page. No manual ad units.
+- Edit `videos.js` to choose which YouTube videos appear in each topic on `/videos`.
+- Keep `sitemap.xml` `<lastmod>` dates current when you change a page.
