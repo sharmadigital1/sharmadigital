@@ -607,6 +607,12 @@ footer a[aria-current="page"] { color: #fff; font-weight: 600; }
   .service-card:hover, .post-card:hover, .video-card:hover, .btn:hover { transform: none; }
 }
 
+
+/* ---------- Nepali (Devanagari) pages ---------- */
+body.ne *:not(.brand):not(.brand *) { font-family: 'Noto Sans Devanagari', 'Poppins', system-ui, sans-serif; }
+body.ne .post-body p, body.ne .post-body li, body.ne .post-body .lead, body.ne .blog-intro { line-height: 2; }
+body.ne .post-body h3 { line-height: 1.5; }
+body.ne .badge { letter-spacing: 0; text-transform: none; }
 /* ================= Free tools (tools.html) ================= */
 .tool-picker { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; max-width: 860px; margin: 0 auto 20px; }
 .tool-pick { font: inherit; text-align: left; display: flex; align-items: center; gap: 14px; padding: 16px 18px; background: #fff; border: 2px solid #e1e9f5; border-radius: 14px; cursor: pointer; color: #123b72; transition: border-color .15s, box-shadow .15s; }
